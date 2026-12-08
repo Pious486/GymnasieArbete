@@ -1,0 +1,153 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\assets\\scripts\\roomdoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\roomdoor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\assets\\scripts\\playercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\playercontrols.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\cameracontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\assets\\scripts\\roomcamerasettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\scripts\\roomcamerasettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\assets\\simple 2d platformer be2\\readme\\scripts\\readmebe2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\simple 2d platformer be2\\readme\\scripts\\readmebe2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{080FE506-5D9F-A28D-BCE1-D8E21BF460D7}|Unity.2D.Welcome.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\unity.2d.welcome.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{080FE506-5D9F-A28D-BCE1-D8E21BF460D7}|Unity.2D.Welcome.csproj|solutionrelative:unity.2d.welcome.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FB9849A4-F64B-736F-5B50-4CA918CB80AF}|FromAssetBundle.csproj|c:\\users\\080610ea\\onedrive - kristianstads kommun\\unity\\gymnasiearbete\\fromassetbundle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FB9849A4-F64B-736F-5B50-4CA918CB80AF}|FromAssetBundle.csproj|solutionrelative:fromassetbundle.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Unity.2D.Welcome.csproj",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Unity.2D.Welcome.csproj",
+              "RelativeDocumentMoniker": "Unity.2D.Welcome.csproj",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Unity.2D.Welcome.csproj",
+              "RelativeToolTip": "Unity.2D.Welcome.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-06T07:05:56.673Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReadmeBE2.cs",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Simple 2D Platformer BE2\\ReadMe\\Scripts\\ReadmeBE2.cs",
+              "RelativeDocumentMoniker": "Assets\\Simple 2D Platformer BE2\\ReadMe\\Scripts\\ReadmeBE2.cs",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Simple 2D Platformer BE2\\ReadMe\\Scripts\\ReadmeBE2.cs",
+              "RelativeToolTip": "Assets\\Simple 2D Platformer BE2\\ReadMe\\Scripts\\ReadmeBE2.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T08:20:53.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PlayerControls.cs",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\PlayerControls.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerControls.cs",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\PlayerControls.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerControls.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T10:22:06.686Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PlayerController.cs",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\PlayerController.cs",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\PlayerController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\PlayerController.cs",
+              "ViewState": "AgIAAEEAAAAAAAAAAAAmwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T09:14:26.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "CameraController.cs",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\CameraController.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\CameraController.cs",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\CameraController.cs",
+              "RelativeToolTip": "Assets\\Scripts\\CameraController.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAswAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T09:44:32.015Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RoomDoor.cs",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\RoomDoor.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RoomDoor.cs",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\RoomDoor.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RoomDoor.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAzwBQAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:00:07.892Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "RoomCameraSettings.cs",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\RoomCameraSettings.cs",
+              "RelativeDocumentMoniker": "Assets\\Scripts\\RoomCameraSettings.cs",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\Assets\\Scripts\\RoomCameraSettings.cs",
+              "RelativeToolTip": "Assets\\Scripts\\RoomCameraSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T13:35:25.25Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FromAssetBundle.csproj",
+              "DocumentMoniker": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\FromAssetBundle.csproj",
+              "RelativeDocumentMoniker": "FromAssetBundle.csproj",
+              "ToolTip": "C:\\Users\\080610ea\\OneDrive - Kristianstads kommun\\Unity\\GymnasieArbete\\FromAssetBundle.csproj",
+              "RelativeToolTip": "FromAssetBundle.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-10-09T12:04:32.877Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
